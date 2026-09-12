@@ -1,0 +1,23 @@
+body {
+    background-color: #f54293;
+}
+
+h1 {
+   font-style: italic; 
+   color:#f5e342;
+}
+
+h2 {
+   font-family:georgia;
+   color:#4254f5;
+}
+
+h3{
+    font-size:30px;
+    color:#a742f5;
+}
+
+p{
+    font-size:20px;
+    color:#42c2f5;
+}
