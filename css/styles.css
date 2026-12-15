@@ -1,23 +1,68 @@
 body {
-    background-color: #42f551;
+  background-color:brown;
 }
 
-h1 {
-   font-style: italic; 
-   color:#f5e342;
+h1{
+    color:red;
+    font-size:40px;
+    font-family:tahoma;
 }
 
-h2 {
-   font-family:georgia;
-   color:#4254f5;
+h2{
+    color:lightblue;
+    font-size:45px;
 }
 
 h3{
+    color:pink;
+    font-size:35px;
+    font-family:courier;
+}
+
+h4{
+    color:orange;
+    font-size:50px;
+    font-family:verdana;
+}
+
+h5{
+    color:yellow;
+    font-family:garamond;
+    font-size:35px;
+}
+
+#page2{
+    color:pink;
     font-size:30px;
-    color:#a742f5;
 }
 
 p{
-    font-size:20px;
-    color:#42c2f5;
+    color:green;
+    font-size:30px;
+    font-family:times;
+}
+
+header{
+    background-color:yellow;
+    border-style:2px solid purple;
+    border-radius:20px;
+    padding:10px;
+}
+
+nav ul {
+  padding-left: 25px; /* Gives bullets room inside the container */
+}
+
+nav ul li {
+  list-style-type: circle;
+  padding: 7px;
+}
+
+nav ul li a {
+  color: purple;
+  text-decoration: none; /* Optional: removes the default underline */
+}
+
+#frontPage{
+    background-color:pink;
 }
